@@ -16,6 +16,8 @@
 		"node": "^12.20.0 || ^14.13.1 || >=16.0.0"
 	},
 	"scripts": {
+		"guard": "node scripts/git-guard.mjs",
+		"guard:install": "node scripts/git-guard.mjs install",
 		"test": "xo && ava && tsd"
 	},
 	"files": [
